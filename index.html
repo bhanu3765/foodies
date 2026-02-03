@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+     <script src="jquery.js"></script>
+    <header>
+        <div class="logo">
+            <h1>Foodie</h1>
+        </div>
+        <nav id="navbar">
+            <ul>
+                <li id="S"><a href="#">Home</a></li>
+                <li id="S"><a href="#">Menu</a></li>
+                <li id="S"><a href="#">Order</a></li>
+                <li id="S"><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Fresh & Delicious Food Delivered To Your Doorstep</h2>
+            <a href="#menu" class="btn">Order Now</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-items">
+            <div class="menu-item">
+                <img src="I1.png" alt="Burger">
+                <h3>Burger</h3>
+                <p>Juicy burgers with a variety of fillings.</p>
+                <button onclick="orderItem('Burger')">Order</button>
+            </div>
+            <div class="menu-item">
+                <img src="F1.jpg" alt="Pizza">
+                <h3>Sandwhich</h3>
+                <p>Delicious cheesy Sandwhich with fresh toppings.</p>
+                <button onclick="orderItem('Sandwhich')" class="p">Order</button>
+            </div>
+            <div class="menu-item">
+                <img src="H1.jpg" alt="Burger meal with french fries">
+                <h3>Burger meal</h3>
+                <p>Burger meal with french fries</p>
+                <button onclick="orderItem('Burger meal with french fries')">Order</button>
+            </div>
+            
+            <div class="menu-item">
+                <img src="F1.jpg" alt="Boil egg">
+                <h3>Sandwhich</h3>
+                <p>Sandwhich with fresh toppings.</p>
+                <button onclick="orderItem('Boil egg')"class="p">Order</button>
+            </div>
+            <div class="menu-item">
+                <img src="D1.jpg" alt="Juicy burgers Meal with a Cold drink and french fries.">
+                <h3> Chicken Lolipop</h3>
+                <p>Juicy burgers Meal with a Cold drink and french fries.</p>
+                <button onclick="orderItem('Juicy burgers Meal with a Cold drink and french fries. ')">Order</button>
+            </div>
+            <div class="menu-item">
+                <img src="H1.jpg" alt="Chicken Lolipop">
+                <h3>Burger meal</h3>
+                <p>Italian Chicken Lolipop and creamy sauces.</p>
+                <button onclick="orderItem('Chicken Lolipop')">Order</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order">
+        <h2>Place Your Order</h2>
+        <form id="orderForm">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="address">Delivery Address:</label>
+            <input type="text" id="address" name="address" required>
+            <label for="foodItem">Food Item:</label>
+            <input type="text" id="foodItem" name="foodItem" readonly required>
+            <button type="submit">Submit Order</button>
+        </form>
+        <p id="orderStatus"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
